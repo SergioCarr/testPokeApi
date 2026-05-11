@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéBuscador</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg" alt="Small Logo" class="small-logo">
+        <div class="logo-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg" alt="Pokémon Logo" class="logo">
+        </div>
+
+        <form id="search-form" class="search-bar">
+            <input type="text" id="pokemon-input" placeholder="pikachu" autocomplete="off" required>
+            <button type="submit" aria-label="Buscar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </button>
+        </form>
+
+        <p id="error-message" class="hidden">Pokémon no encontrado. Intenta con el nombre exacto.</p>
+
+        <div id="pokemon-card" class="card hidden">
+            <div class="card-image">
+                <img id="poke-img" src="" alt="Pokemon">
+            </div>
+            
+            <div class="card-info">
+                <span id="poke-id" class="poke-id">#000</span>
+                <h1 id="poke-name">Nombre</h1>
+                
+                <div id="poke-types" class="types-container">
+                    </div>
+
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-label">HEIGHT</span>
+                        <span id="poke-height" class="stat-value">0.0 m</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">WEIGHT</span>
+                        <span id="poke-weight" class="stat-value">0.0 kg</span>
+                    </div>
+                </div>
+
+                <div class="abilities-section">
+                    <span class="stat-label">ABILITIES</span>
+                    <div id="poke-abilities" class="abilities-container">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
